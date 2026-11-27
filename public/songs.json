@@ -1,0 +1,14 @@
+[
+{"id":1,"title":"Neon Skyline","artist":"Aurora Vale","genre":"Pop","duration":214},
+{"id":2,"title":"Midnight Drive","artist":"The Lowlights","genre":"Rock","duration":243},
+{"id":3,"title":"Paper Boats","artist":"Mira June","genre":"Indie","duration":187},
+{"id":4,"title":"Gravity Wells","artist":"Orbit Kids","genre":"Electronic","duration":256},
+{"id":5,"title":"Slow Burn","artist":"Delta Rose","genre":"Soul","duration":231},
+{"id":6,"title":"City of Glass","artist":"Aurora Vale","genre":"Pop","duration":198},
+{"id":7,"title":"Rust & Bone","artist":"The Lowlights","genre":"Rock","duration":277},
+{"id":8,"title":"Lantern","artist":"Mira June","genre":"Indie","duration":205},
+{"id":9,"title":"Pulse Theory","artist":"Orbit Kids","genre":"Electronic","duration":289},
+{"id":10,"title":"Sunday Light","artist":"Delta Rose","genre":"Soul","duration":224},
+{"id":11,"title":"Static Hearts","artist":"Neon Parade","genre":"Pop","duration":192},
+{"id":12,"title":"Blue Hour","artist":"Mira June","genre":"Jazz","duration":262}
+]
